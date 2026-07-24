@@ -31,9 +31,11 @@ function overlay(body: string) {
   return Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
     <defs>
       <filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#34506d" flood-opacity=".17"/></filter>
-      <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0L10 5L0 10z" fill="${blue}"/></marker>
-      <marker id="arrow-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0L10 5L0 10z" fill="${coral}"/></marker>
-      <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0L10 5L0 10z" fill="${green}"/></marker>
+      <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="${blue}"/></marker>
+      <marker id="arrow-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="${coral}"/></marker>
+      <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="${green}"/></marker>
+      <marker id="arrow-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="${violet}"/></marker>
+      <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="${amber}"/></marker>
     </defs>
     ${body}
   </svg>`);
@@ -45,7 +47,7 @@ function title(text: string, subtitle: string) {
 }
 
 function panelFrame(x: number, y: number, width: number, height: number, color: string) {
-  return `<rect x="${x - 4}" y="${y - 4}" width="${width + 8}" height="${height + 8}" rx="24" fill="none" stroke="${color}" stroke-width="5" filter="url(#shadow)"/>`;
+  return `<rect x="${x - 3}" y="${y - 3}" width="${width + 6}" height="${height + 6}" rx="24" fill="none" stroke="${color}" stroke-width="2.5" filter="url(#shadow)"/>`;
 }
 
 function label(
@@ -57,10 +59,10 @@ function label(
   color: string,
 ) {
   return `<g filter="url(#shadow)">
-    <rect x="${x}" y="${y}" width="${width}" height="112" rx="22" fill="${white}" stroke="${color}" stroke-width="4"/>
-    <rect x="${x}" y="${y}" width="18" height="112" rx="9" fill="${color}"/>
-    <text x="${x + 38}" y="${y + 42}" fill="${color}" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">${escape(heading)}</text>
-    <text x="${x + 38}" y="${y + 82}" fill="${ink}" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800">${escape(value)}</text>
+    <rect x="${x}" y="${y}" width="${width}" height="112" rx="22" fill="${white}" stroke="${color}" stroke-width="2.5"/>
+    <rect x="${x}" y="${y}" width="10" height="112" rx="5" fill="${color}"/>
+    <text x="${x + 30}" y="${y + 42}" fill="${color}" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">${escape(heading)}</text>
+    <text x="${x + 30}" y="${y + 82}" fill="${ink}" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800">${escape(value)}</text>
   </g>`;
 }
 
@@ -70,10 +72,16 @@ function arrow(
   x2: number,
   y2: number,
   color = blue,
+  elbowY = y1 - 52,
 ) {
-  const marker =
-    color === coral ? "arrow-coral" : color === green ? "arrow-green" : "arrow-blue";
-  return `<path d="M${x1} ${y1} C${x1} ${(y1 + y2) / 2}, ${x2} ${(y1 + y2) / 2}, ${x2} ${y2}" fill="none" stroke="${color}" stroke-width="7" marker-end="url(#${marker})"/>`;
+  const markers: Record<string, string> = {
+    [blue]: "arrow-blue",
+    [coral]: "arrow-coral",
+    [green]: "arrow-green",
+    [violet]: "arrow-violet",
+    [amber]: "arrow-amber",
+  };
+  return `<path d="M${x1} ${y1} V${elbowY} H${x2} V${y2}" fill="none" stroke="${color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#${markers[color] ?? "arrow-blue"})"/>`;
 }
 
 async function crop(
@@ -109,10 +117,10 @@ async function renderLangfuseOverview() {
     label(80, 945, 680, "TRACE COHORT", "54 traces in dashboard hour", blue),
     label(860, 945, 680, "MEASURED MODEL COST", "$0.137708 across captured Kimi work", violet),
     label(1640, 945, 680, "TRACE-LEVEL SCORES", "99 scores · correctness + time share", green),
-    arrow(420, 945, 420, 835, blue),
-    arrow(1200, 945, 1200, 835, violet),
-    arrow(1980, 945, 1980, 835, green),
-    `<rect x="310" y="1120" width="1780" height="118" rx="28" fill="#fff4e5" stroke="${amber}" stroke-width="4"/>
+    arrow(420, 945, 150, 405, blue, 900),
+    arrow(1200, 945, 995, 405, violet, 900),
+    arrow(1980, 945, 1725, 405, green, 900),
+    `<rect x="310" y="1120" width="1780" height="118" rx="28" fill="#fff4e5" stroke="${amber}" stroke-width="2.5"/>
      <text x="1200" y="1170" text-anchor="middle" fill="${ink}" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="800">Use tags to split the same workload by model, prompt, journey, and endpoint</text>
      <text x="1200" y="1212" text-anchor="middle" fill="${muted}" font-family="Inter,Arial,sans-serif" font-size="24">Do not compare mixed cohorts and call the result a prompt improvement.</text>`,
   ].join("");
@@ -147,11 +155,12 @@ async function renderCloudWatch() {
     label(650, 935, 520, "CLIENT ERRORS", "0 · including HTTP 429", green),
     label(1220, 935, 520, "BILLABLE TOKENS", "91.6K input · 10.4K output", violet),
     label(1790, 935, 530, "TOKEN TAIL", "input p99 1.62K · output p99 254", amber),
-    arrow(340, 935, 360, 565, blue),
-    arrow(910, 935, 1080, 565, green),
-    arrow(1480, 935, 1770, 565, violet),
-    arrow(2055, 935, 1660, 740, amber),
-    `<rect x="250" y="1120" width="1900" height="122" rx="28" fill="#fff0f0" stroke="${coral}" stroke-width="4"/>
+    arrow(340, 935, 450, 407, blue, 890),
+    arrow(910, 935, 1195, 407, green, 890),
+    arrow(1480, 935, 1765, 407, violet, 890),
+    arrow(1915, 935, 995, 632, amber, 890),
+    arrow(2200, 935, 2115, 632, amber, 890),
+    `<rect x="250" y="1120" width="1900" height="122" rx="28" fill="#fff0f0" stroke="${coral}" stroke-width="2.5"/>
      <text x="1200" y="1170" text-anchor="middle" fill="${ink}" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="800">CloudWatch does not expose Mantle latency or TTFT</text>
      <text x="1200" y="1214" text-anchor="middle" fill="${muted}" font-family="Inter,Arial,sans-serif" font-size="24">Use Langfuse and OpenTelemetry spans to attribute model vs MCP latency.</text>`,
   ].join("");
@@ -186,9 +195,9 @@ async function renderJaeger() {
     label(100, 1090, 650, "FAST MODEL TURNS", "1.85 s · 1.49 s · 2.01 s", violet),
     label(875, 1090, 650, "ALL MCP SPANS", "0.611 s total", green),
     label(1650, 1090, 650, "ROOT-CAUSE SPAN", "final LLM turn · 20.37 s", coral),
-    arrow(425, 1090, 670, 700, violet),
-    arrow(1200, 1090, 1240, 765, green),
-    arrow(1975, 1090, 1975, 665, coral),
+    arrow(425, 1090, 680, 477, violet, 1048),
+    arrow(1200, 1090, 780, 510, green, 1048),
+    arrow(1975, 1090, 1030, 1010, coral, 1048),
   ].join("");
   await sharp({
     create: { width: W, height: H, channels: 4, background: bg },
@@ -229,9 +238,9 @@ async function renderLangfuseTrace() {
     label(170, 1050, 560, "WORKFLOW", "26.42 s · 18 spans", violet),
     label(825, 1050, 560, "TOOLCHAIN", "preflight → approval → schedule", green),
     label(1660, 1050, 560, "BOTTLENECK", "20.37 s final generation", coral),
-    arrow(450, 1050, 460, 760, violet),
-    arrow(1105, 1050, 820, 780, green),
-    arrow(1940, 1050, 2020, 700, coral),
+    arrow(450, 1050, 390, 350, violet, 1000),
+    arrow(1105, 1050, 365, 660, green, 1000),
+    arrow(1940, 1050, 1380, 960, coral, 1000),
   ].join("");
   await sharp({
     create: { width: W, height: H, channels: 4, background: bg },
