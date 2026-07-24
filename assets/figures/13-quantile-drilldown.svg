@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#406080" flood-opacity=".14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b75d1"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1450" cy="70" r="190" fill="#0b75d1" opacity=".08"/>
+  <text x="80" y="80" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">Turn a p95 symptom into one explainable trace</text>
+  <text x="80" y="120" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="22">Do not add component p95s; follow the actual parent/child critical path for the slow cohort.</text>
+  <g filter="url(#shadow)">
+    <rect x="55" y="230" width="330" height="440" rx="24" fill="#ffffff" stroke="#0b75d1" stroke-width="2"/>
+    <rect x="55" y="230" width="10" height="440" rx="5" fill="#0b75d1"/>
+    <text x="87" y="275" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">1 · WORKFLOW SLO</text>
+    <text x="87" y="312" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Gatling / API result</text><text x="87" y="340" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="87" y="368" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">p50  6.72 s</text><text x="87" y="396" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">p95 29.22 s</text><text x="87" y="424" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="87" y="452" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">p50 = typical journey</text><text x="87" y="480" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">p95 = slow-user cohort</text><text x="87" y="508" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="87" y="536" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Select p95 trace IDs</text>
+  </g><g filter="url(#shadow)">
+    <rect x="445" y="230" width="330" height="440" rx="24" fill="#ffffff" stroke="#6746d7" stroke-width="2"/>
+    <rect x="445" y="230" width="10" height="440" rx="5" fill="#6746d7"/>
+    <text x="477" y="275" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">2 · LANGFUSE</text>
+    <text x="477" y="312" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Compare observations</text><text x="477" y="340" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="477" y="368" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">generation p95 13.40 s</text><text x="477" y="396" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">MCP p95 ≤ 0.519 s</text><text x="477" y="424" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">LLM share 97.5%</text><text x="477" y="452" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="477" y="480" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">slice model / prompt</text><text x="477" y="508" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">journey / turn / tokens</text>
+  </g><g filter="url(#shadow)">
+    <rect x="835" y="230" width="330" height="440" rx="24" fill="#ffffff" stroke="#d64545" stroke-width="2"/>
+    <rect x="835" y="230" width="10" height="440" rx="5" fill="#d64545"/>
+    <text x="867" y="275" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">3 · JAEGER</text>
+    <text x="867" y="312" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Open the same trace</text><text x="867" y="340" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="867" y="368" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">2 services · 18 spans</text><text x="867" y="396" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">workflow 26.42 s</text><text x="867" y="424" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">final LLM 20.37 s</text><text x="867" y="452" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">all MCP 0.611 s</text><text x="867" y="480" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="867" y="508" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">follow critical path</text>
+  </g><g filter="url(#shadow)">
+    <rect x="1225" y="230" width="320" height="440" rx="24" fill="#ffffff" stroke="#07835d" stroke-width="2"/>
+    <rect x="1225" y="230" width="10" height="440" rx="5" fill="#07835d"/>
+    <text x="1257" y="275" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">4 · TUNE</text>
+    <text x="1257" y="312" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Act on evidence</text><text x="1257" y="340" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="1257" y="368" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">prompt + token shape</text><text x="1257" y="396" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">model capacity / queue</text><text x="1257" y="424" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">gateway / network</text><text x="1257" y="452" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">tool implementation</text><text x="1257" y="480" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="1257" y="508" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">re-run same workload</text>
+  </g><path d="M385 445 L445 445" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M775 445 L835 445" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M1165 445 L1225 445" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="800" y="755" text-anchor="middle" fill="#d97706" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">Aggregate → cohort → trace → span → root cause → controlled re-test</text>
+  <text x="80" y="860" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="16">BEDROCK × MCP PERFORMANCE LAB · SYNTHETIC VENDOR PAYMENTS</text>
+  </svg>

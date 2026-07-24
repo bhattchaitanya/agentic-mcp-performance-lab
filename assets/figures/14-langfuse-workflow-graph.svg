@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#406080" flood-opacity=".14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b75d1"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1450" cy="70" r="190" fill="#0b75d1" opacity=".08"/>
+  <text x="80" y="80" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">One Langfuse trace: the complete agent workflow</text>
+  <text x="80" y="120" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="22">The same trace ID links model turns, public MCP tools, and nested components.</text>
+  <rect x="80" y="150" width="1440" height="62" rx="18" fill="#e8f1ff" stroke="#0b75d1" stroke-width="2"/>
+       <text x="105" y="190" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700">TAGS</text>
+       <text x="185" y="190" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">model:kimi-k2.5  ·  journey:approval_required  ·  prompt:optimized  ·  endpoint:mantle</text><g filter="url(#shadow)">
+    <rect x="55" y="310" width="150" height="126" rx="22" fill="#0b75d1" fill-opacity="0.08" stroke="#0b75d1" stroke-width="3"/>
+    <text x="77" y="355" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800">WORKFLOW</text>
+    <text x="77" y="395" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">26.42 s</text>
+  </g><g filter="url(#shadow)">
+    <rect x="260" y="310" width="145" height="126" rx="22" fill="#6746d7" fill-opacity="0.08" stroke="#6746d7" stroke-width="3"/>
+    <text x="282" y="355" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800">LLM 1</text>
+    <text x="282" y="395" fill="#6746d7" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">1.85 s</text>
+  </g><g filter="url(#shadow)">
+    <rect x="460" y="310" width="165" height="126" rx="22" fill="#07835d" fill-opacity="0.08" stroke="#07835d" stroke-width="3"/>
+    <text x="482" y="355" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800">PREFLIGHT</text>
+    <text x="482" y="395" fill="#07835d" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">75 ms</text>
+  </g><g filter="url(#shadow)">
+    <rect x="680" y="310" width="145" height="126" rx="22" fill="#6746d7" fill-opacity="0.08" stroke="#6746d7" stroke-width="3"/>
+    <text x="702" y="355" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800">LLM 2</text>
+    <text x="702" y="395" fill="#6746d7" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">1.49 s</text>
+  </g><g filter="url(#shadow)">
+    <rect x="880" y="310" width="155" height="126" rx="22" fill="#d97706" fill-opacity="0.08" stroke="#d97706" stroke-width="3"/>
+    <text x="902" y="355" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800">APPROVAL</text>
+    <text x="902" y="395" fill="#d97706" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">243 ms</text>
+  </g><g filter="url(#shadow)">
+    <rect x="1090" y="310" width="145" height="126" rx="22" fill="#6746d7" fill-opacity="0.08" stroke="#6746d7" stroke-width="3"/>
+    <text x="1112" y="355" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800">LLM 3</text>
+    <text x="1112" y="395" fill="#6746d7" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">2.01 s</text>
+  </g><g filter="url(#shadow)">
+    <rect x="1290" y="310" width="165" height="126" rx="22" fill="#07835d" fill-opacity="0.08" stroke="#07835d" stroke-width="3"/>
+    <text x="1312" y="355" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800">SCHEDULE</text>
+    <text x="1312" y="395" fill="#07835d" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">79 ms</text>
+  </g><path d="M205 373 L260 373" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M405 373 L460 373" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M625 373 L680 373" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M825 373 L880 373" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M1035 373 L1090 373" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M1235 373 L1290 373" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M1372 436 C1372 500 1210 505 1210 570" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/><g filter="url(#shadow)">
+    <rect x="1010" y="570" width="400" height="126" rx="22" fill="#d64545" fill-opacity="0.12" stroke="#d64545" stroke-width="3"/>
+    <text x="1032" y="615" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800">FINAL LLM TURN</text>
+    <text x="1032" y="655" fill="#d64545" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700">20.37 s · 109 output tokens</text>
+  </g><rect x="1120" y="510" width="280" height="52" rx="16" fill="#d64545"/>
+       <text x="1260" y="544" text-anchor="middle" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">77% OF WORKFLOW TIME</text><path d="M542 436 L542 540" fill="none" stroke="#07835d" stroke-width="3" marker-end="url(#arrow)"/><rect x="120" y="570" width="142" height="54" rx="16" fill="#ffffff" stroke="#07835d" stroke-width="2"/>
+     <text x="191" y="604" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">vendor</text><rect x="280" y="570" width="142" height="54" rx="16" fill="#ffffff" stroke="#07835d" stroke-width="2"/>
+     <text x="351" y="604" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">invoice</text><rect x="440" y="570" width="142" height="54" rx="16" fill="#ffffff" stroke="#07835d" stroke-width="2"/>
+     <text x="511" y="604" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">cash</text><rect x="600" y="570" width="142" height="54" rx="16" fill="#ffffff" stroke="#07835d" stroke-width="2"/>
+     <text x="671" y="604" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">policy</text><line x1="191" y1="570" x2="542" y2="540" stroke="#07835d" stroke-width="2"/>
+       <line x1="351" y1="570" x2="542" y2="540" stroke="#07835d" stroke-width="2"/>
+       <line x1="511" y1="570" x2="542" y2="540" stroke="#07835d" stroke-width="2"/>
+       <line x1="671" y1="570" x2="542" y2="540" stroke="#07835d" stroke-width="2"/><rect x="760" y="680" width="142" height="54" rx="16" fill="#ffffff" stroke="#07835d" stroke-width="2"/>
+     <text x="831" y="714" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">audit</text><path d="M1372 436 C1372 690 990 707 902 707" fill="none" stroke="#07835d" stroke-width="3" marker-end="url(#arrow)"/><rect x="80" y="755" width="1440" height="66" rx="20" fill="#fff4e5" stroke="#d97706" stroke-width="2"/>
+       <text x="800" y="797" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">FOCUS: the final generation—not MCP—is the critical-path bottleneck</text>
+  <text x="80" y="860" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="16">BEDROCK × MCP PERFORMANCE LAB · SYNTHETIC VENDOR PAYMENTS</text>
+  </svg>

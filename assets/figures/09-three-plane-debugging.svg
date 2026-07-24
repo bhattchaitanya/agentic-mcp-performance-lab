@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#406080" flood-opacity=".14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b75d1"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1450" cy="70" r="190" fill="#0b75d1" opacity=".08"/>
+  <text x="80" y="80" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">CloudWatch → Langfuse → Jaeger</text>
+  <text x="80" y="120" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="22">Three views separate provider, LLM, and MCP latency.</text>
+  <g filter="url(#shadow)">
+    <rect x="70" y="230" width="420" height="430" rx="24" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+    <rect x="70" y="230" width="10" height="430" rx="5" fill="#d97706"/>
+    <text x="102" y="275" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">1 · CloudWatch</text>
+    <text x="102" y="312" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">AWS-side throughput + errors</text><text x="102" y="340" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="102" y="368" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">90 completed inferences</text><text x="102" y="396" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">0 HTTP 4xx / 429</text><text x="102" y="424" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">91.6K input tokens</text><text x="102" y="452" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">10.4K output tokens</text><text x="102" y="480" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="102" y="508" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Question: provider saturation?</text>
+  </g><g filter="url(#shadow)">
+    <rect x="590" y="230" width="420" height="430" rx="24" fill="#ffffff" stroke="#6746d7" stroke-width="2"/>
+    <rect x="590" y="230" width="10" height="430" rx="5" fill="#6746d7"/>
+    <text x="622" y="275" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">2 · Langfuse</text>
+    <text x="622" y="312" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">LLM-aware aggregate analysis</text><text x="622" y="340" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="622" y="368" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">91 generation spans</text><text x="622" y="396" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">p50 / p90 / p95 / p99</text><text x="622" y="424" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">prompt + journey tags</text><text x="622" y="452" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">tokens, cost, quality scores</text><text x="622" y="480" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="622" y="508" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Question: which model turn?</text>
+  </g><g filter="url(#shadow)">
+    <rect x="1110" y="230" width="420" height="430" rx="24" fill="#ffffff" stroke="#d64545" stroke-width="2"/>
+    <rect x="1110" y="230" width="10" height="430" rx="5" fill="#d64545"/>
+    <text x="1142" y="275" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">3 · Jaeger</text>
+    <text x="1142" y="312" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Distributed critical path</text><text x="1142" y="340" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="1142" y="368" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">2 services · 18 spans</text><text x="1142" y="396" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">agent → MCP propagation</text><text x="1142" y="424" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">nested tool fan-out</text><text x="1142" y="452" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">network + component timing</text><text x="1142" y="480" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="1142" y="508" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Question: which dependency?</text>
+  </g><path d="M490 445 L590 445" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="540" y="433" text-anchor="middle" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">narrow</text><path d="M1010 445 L1110 445" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="1060" y="433" text-anchor="middle" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">follow</text><rect x="250" y="715" width="1100" height="72" rx="20" fill="#e8f2ff" stroke="#0b75d1" stroke-width="2"/>
+       <text x="800" y="760" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="700">Reconcile telemetry: CloudWatch 90 vs Langfuse 91 · 1.1% gap to alert on, not hide</text>
+  <text x="80" y="860" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="16">BEDROCK × MCP PERFORMANCE LAB · SYNTHETIC VENDOR PAYMENTS</text>
+  </svg>

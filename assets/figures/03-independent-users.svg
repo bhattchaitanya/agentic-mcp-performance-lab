@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#406080" flood-opacity=".14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b75d1"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1450" cy="70" r="190" fill="#0b75d1" opacity=".08"/>
+  <text x="80" y="80" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">Ten concurrent users, ten independent clocks</text>
+  <text x="80" y="120" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="22">Closed concurrency holds load steady; randomized pauses and branch lengths prevent synchronization.</text>
+  <text x="80" y="217" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="17">VU 1</text>
+      <rect x="190" y="195" width="170" height="32" rx="16" fill="#0b75d1" opacity=".82"/>
+      <text x="205" y="217" fill="#f6f9fc" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">straight</text>
+      <rect x="480" y="195" width="110" height="32" rx="16" fill="#0b75d1" opacity=".45"/>
+      <rect x="740" y="195" width="180" height="32" rx="16" fill="#0b75d1" opacity=".70"/><text x="80" y="274" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="17">VU 2</text>
+      <rect x="231" y="252" width="225" height="32" rx="16" fill="#07835d" opacity=".82"/>
+      <text x="246" y="274" fill="#f6f9fc" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">duplicate</text>
+      <rect x="521" y="252" width="145" height="32" rx="16" fill="#07835d" opacity=".45"/>
+      <rect x="757" y="252" width="250" height="32" rx="16" fill="#07835d" opacity=".70"/><text x="80" y="331" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="17">VU 3</text>
+      <rect x="272" y="309" width="280" height="32" rx="16" fill="#d97706" opacity=".82"/>
+      <text x="287" y="331" fill="#f6f9fc" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">missing PO</text>
+      <rect x="562" y="309" width="180" height="32" rx="16" fill="#d97706" opacity=".45"/>
+      <rect x="774" y="309" width="180" height="32" rx="16" fill="#d97706" opacity=".70"/><text x="80" y="388" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="17">VU 4</text>
+      <rect x="313" y="366" width="170" height="32" rx="16" fill="#6746d7" opacity=".82"/>
+      <text x="328" y="388" fill="#f6f9fc" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">approval</text>
+      <rect x="603" y="366" width="215" height="32" rx="16" fill="#6746d7" opacity=".45"/>
+      <rect x="791" y="366" width="250" height="32" rx="16" fill="#6746d7" opacity=".70"/><text x="80" y="445" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="17">VU 5</text>
+      <rect x="224" y="423" width="225" height="32" rx="16" fill="#d64545" opacity=".82"/>
+      <text x="239" y="445" fill="#f6f9fc" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">future date</text>
+      <rect x="514" y="423" width="110" height="32" rx="16" fill="#d64545" opacity=".45"/>
+      <rect x="808" y="423" width="180" height="32" rx="16" fill="#d64545" opacity=".70"/><text x="80" y="502" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="17">VU 6</text>
+      <rect x="265" y="480" width="280" height="32" rx="16" fill="#0b75d1" opacity=".82"/>
+      <text x="280" y="502" fill="#f6f9fc" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">straight</text>
+      <rect x="555" y="480" width="145" height="32" rx="16" fill="#0b75d1" opacity=".45"/>
+      <rect x="825" y="480" width="250" height="32" rx="16" fill="#0b75d1" opacity=".70"/><text x="80" y="559" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="17">VU 7</text>
+      <rect x="306" y="537" width="170" height="32" rx="16" fill="#07835d" opacity=".82"/>
+      <text x="321" y="559" fill="#f6f9fc" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">duplicate</text>
+      <rect x="596" y="537" width="180" height="32" rx="16" fill="#07835d" opacity=".45"/>
+      <rect x="752" y="537" width="180" height="32" rx="16" fill="#07835d" opacity=".70"/><text x="80" y="616" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="17">VU 8</text>
+      <rect x="217" y="594" width="225" height="32" rx="16" fill="#d97706" opacity=".82"/>
+      <text x="232" y="616" fill="#f6f9fc" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">missing PO</text>
+      <rect x="507" y="594" width="215" height="32" rx="16" fill="#d97706" opacity=".45"/>
+      <rect x="769" y="594" width="250" height="32" rx="16" fill="#d97706" opacity=".70"/><text x="80" y="673" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="17">VU 9</text>
+      <rect x="258" y="651" width="280" height="32" rx="16" fill="#6746d7" opacity=".82"/>
+      <text x="273" y="673" fill="#f6f9fc" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">approval</text>
+      <rect x="548" y="651" width="110" height="32" rx="16" fill="#6746d7" opacity=".45"/>
+      <rect x="786" y="651" width="180" height="32" rx="16" fill="#6746d7" opacity=".70"/><text x="80" y="730" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="17">VU 10</text>
+      <rect x="299" y="708" width="170" height="32" rx="16" fill="#d64545" opacity=".82"/>
+      <text x="314" y="730" fill="#f6f9fc" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">future date</text>
+      <rect x="589" y="708" width="145" height="32" rx="16" fill="#d64545" opacity=".45"/>
+      <rect x="803" y="708" width="250" height="32" rx="16" fill="#d64545" opacity=".70"/>
+    <line x1="180" y1="790" x2="1460" y2="790" stroke="#52677d" stroke-width="2"/>
+    <text x="180" y="825" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">time → model → tools → model → outcome; a completed VU is immediately replaced</text>
+  <text x="80" y="860" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="16">BEDROCK × MCP PERFORMANCE LAB · SYNTHETIC VENDOR PAYMENTS</text>
+  </svg>

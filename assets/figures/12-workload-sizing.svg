@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#406080" flood-opacity=".14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b75d1"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1450" cy="70" r="190" fill="#0b75d1" opacity=".08"/>
+  <text x="80" y="80" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">Size the agent from the workflow it will replace</text>
+  <text x="80" y="120" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="22">Measure today's overlap first; automation removes human pacing and increases the peak.</text>
+  <g filter="url(#shadow)">
+    <rect x="70" y="210" width="390" height="430" rx="24" fill="#ffffff" stroke="#0b75d1" stroke-width="2"/>
+    <rect x="70" y="210" width="10" height="430" rx="5" fill="#0b75d1"/>
+    <text x="102" y="255" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">1 · MANUAL BASELINE</text>
+    <text x="102" y="292" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Count overlapping workflows</text><text x="102" y="320" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">from audit / ticket / ERP logs</text><text x="102" y="348" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="102" y="376" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">retain branch distribution</text><text x="102" y="404" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">retain seasonal peaks</text><text x="102" y="432" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">separate human wait time</text><text x="102" y="460" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">measure arrival bursts</text><text x="102" y="488" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="102" y="516" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Output: current peak overlap</text>
+  </g><g filter="url(#shadow)">
+    <rect x="605" y="210" width="390" height="430" rx="24" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+    <rect x="605" y="210" width="10" height="430" rx="5" fill="#d97706"/>
+    <text x="637" y="255" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">2 · AUTOMATION BUFFER</text>
+    <text x="637" y="292" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">More work finishes per hour</text><text x="637" y="320" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">human pacing disappears</text><text x="637" y="348" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="637" y="376" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">model turns multiply demand</text><text x="637" y="404" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">retries amplify requests</text><text x="637" y="432" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">schedules align into bursts</text><text x="637" y="460" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">subagents may fan out</text><text x="637" y="488" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="637" y="516" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Output: buffered design peak</text>
+  </g><g filter="url(#shadow)">
+    <rect x="1140" y="210" width="390" height="430" rx="24" fill="#ffffff" stroke="#07835d" stroke-width="2"/>
+    <rect x="1140" y="210" width="10" height="430" rx="5" fill="#07835d"/>
+    <text x="1172" y="255" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">3 · LOAD MODEL</text>
+    <text x="1172" y="292" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Closed, independent journeys</text><text x="1172" y="320" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">random pauses + branches</text><text x="1172" y="348" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="1172" y="376" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">CASE-STUDY ASSUMPTION</text><text x="1172" y="404" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="1172" y="432" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">10 CONCURRENT</text><text x="1172" y="460" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">WORKFLOW EXECUTIONS</text><text x="1172" y="488" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18"></text><text x="1172" y="516" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Test the whole critical path</text>
+  </g><path d="M460 420 L605 420" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="532.5" y="408" text-anchor="middle" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">multiply</text><path d="M995 420 L1140 420" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="1067.5" y="408" text-anchor="middle" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">model</text><rect x="210" y="700" width="1180" height="78" rx="22" fill="#f0ebff" stroke="#6746d7" stroke-width="2"/>
+       <text x="800" y="749" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700">peak workflows = observed overlap × automation uplift × burst headroom</text>
+  <text x="80" y="860" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="16">BEDROCK × MCP PERFORMANCE LAB · SYNTHETIC VENDOR PAYMENTS</text>
+  </svg>

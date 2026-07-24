@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#406080" flood-opacity=".14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b75d1"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1450" cy="70" r="190" fill="#0b75d1" opacity=".08"/>
+  <text x="80" y="80" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">One 26.42-second workflow, annotated</text>
+  <text x="80" y="120" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="22">The final model turn dominates even though it emits fewer tokens than an earlier fast turn.</text>
+  <line x1="115" y1="385" x2="1480" y2="385" stroke="#52677d" stroke-width="8" opacity=".35"/>
+       <rect x="115" y="330" width="98" height="110" rx="18" fill="#eee9ff" stroke="#6746d7" stroke-width="2"/>
+       <text x="164" y="378" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">LLM 1</text>
+       <text x="164" y="410" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="16">1.85 s</text>
+       <rect x="230" y="347" width="14" height="76" rx="7" fill="#07835d"/>
+       <rect x="258" y="330" width="80" height="110" rx="18" fill="#eee9ff" stroke="#6746d7" stroke-width="2"/>
+       <text x="298" y="378" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">LLM 2</text>
+       <text x="298" y="410" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="16">1.49 s</text>
+       <rect x="352" y="347" width="21" height="76" rx="7" fill="#d97706"/>
+       <rect x="388" y="330" width="108" height="110" rx="18" fill="#eee9ff" stroke="#6746d7" stroke-width="2"/>
+       <text x="442" y="378" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">LLM 3</text>
+       <text x="442" y="410" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="16">2.01 s</text>
+       <rect x="512" y="347" width="20" height="76" rx="7" fill="#07835d"/>
+       <rect x="548" y="285" width="900" height="200" rx="28" fill="#fff0f0" stroke="#d64545" stroke-width="3"/>
+       <text x="590" y="360" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="800">FINAL LLM TURN · 20.37 s</text>
+       <text x="590" y="410" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25">109 output tokens · 5.35 end-to-end tokens/s</text>
+       <text x="590" y="452" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="21">77% of total workflow wall time</text><g filter="url(#shadow)">
+    <rect x="115" y="570" width="440" height="175" rx="24" fill="#ffffff" stroke="#07835d" stroke-width="2"/>
+    <rect x="115" y="570" width="10" height="175" rx="5" fill="#07835d"/>
+    <text x="147" y="615" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">MCP stayed small</text>
+    <text x="147" y="652" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">preflight 75 ms</text><text x="147" y="680" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">approval 243 ms · schedule 79 ms</text>
+  </g><g filter="url(#shadow)">
+    <rect x="610" y="570" width="440" height="175" rx="24" fill="#ffffff" stroke="#6746d7" stroke-width="2"/>
+    <rect x="610" y="570" width="10" height="175" rx="5" fill="#6746d7"/>
+    <text x="642" y="615" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">Earlier turn was faster</text>
+    <text x="642" y="652" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">122 output tokens in 2.01 s</text><text x="642" y="680" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">≈60.6 end-to-end tokens/s</text>
+  </g><g filter="url(#shadow)">
+    <rect x="1105" y="570" width="375" height="175" rx="24" fill="#ffffff" stroke="#d64545" stroke-width="2"/>
+    <rect x="1105" y="570" width="10" height="175" rx="5" fill="#d64545"/>
+    <text x="1137" y="615" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">Diagnosis</text>
+    <text x="1137" y="652" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">model-side tail/capacity</text><text x="1137" y="680" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">not tool latency or output size</text>
+  </g>
+  <text x="80" y="860" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="16">BEDROCK × MCP PERFORMANCE LAB · SYNTHETIC VENDOR PAYMENTS</text>
+  </svg>

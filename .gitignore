@@ -1,0 +1,28 @@
+node_modules/
+dist/
+.env*
+!.env.example
+results/
+work/
+work-langfuse-*.json
+*.log
+target/
+gatling/target/
+.DS_Store
+assets/hero/bedrock-mcp-agent-lab-hero.png
+assets/hero/bedrock-mcp-agent-lab-hero.webp
+
+# Browser captures can contain local identity, session IDs, trace IDs, or
+# synthetic business identifiers. Publish only the reviewed redacted set.
+assets/screenshots/*
+!assets/screenshots/cloudwatch-kimi-annotated.png
+!assets/screenshots/jaeger-critical-path-annotated.png
+!assets/screenshots/langfuse-overview-annotated.png
+!assets/screenshots/langfuse-trace-annotated.png
+!assets/screenshots/langfuse-01-select-session.png
+!assets/screenshots/langfuse-02-debug-session.png
+!assets/screenshots/langfuse-03-trace-tree.png
+!assets/screenshots/langfuse-04-mcp-graph.png
+!assets/screenshots/gatling-01-final-report.png
+!assets/screenshots/gatling-02-concurrency-throughput.png
+!assets/screenshots/gatling-03-script.png

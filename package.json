@@ -1,0 +1,46 @@
+{
+  "name": "bedrock-mcp-performance-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev:api": "tsx src/api.ts",
+    "dev:mcp": "tsx src/mcp-server.ts",
+    "dev": "./scripts/start-local.sh",
+    "test": "vitest run",
+    "gatling": "cd gatling && ../node_modules/.bin/gatling run --non-interactive",
+    "report": "tsx src/report.ts",
+    "render": "tsx src/render-figures.ts && tsx src/render-annotated-evidence.ts && tsx src/render-deep-dive.ts",
+    "blog": "npm run render && tsx src/write-blog.ts",
+    "langfuse:scores": "node scripts/publish-langfuse-performance-scores.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "3.1093.0",
+    "@aws-sdk/credential-providers": "3.1093.0",
+    "@gatling.io/core": "3.15.103",
+    "@gatling.io/http": "3.15.103",
+    "@langchain/langgraph": "1.4.8",
+    "@langfuse/otel": "5.9.1",
+    "@langfuse/tracing": "5.9.1",
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "@opentelemetry/api": "1.9.0",
+    "@opentelemetry/exporter-trace-otlp-http": "0.221.0",
+    "@opentelemetry/sdk-node": "0.221.0",
+    "@opentelemetry/sdk-trace-base": "2.5.0",
+    "@smithy/core": "^3.29.7",
+    "@smithy/signature-v4": "^5.6.8",
+    "dotenv": "17.2.3",
+    "express": "5.2.1",
+    "sharp": "0.35.3",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@gatling.io/cli": "3.15.103",
+    "@types/express": "5.0.3",
+    "@types/node": "24.10.0",
+    "tsx": "4.23.1",
+    "typescript": "7.0.2",
+    "vitest": "4.0.8"
+  }
+}

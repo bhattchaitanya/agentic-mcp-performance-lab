@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#406080" flood-opacity=".14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b75d1"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1450" cy="70" r="190" fill="#0b75d1" opacity=".08"/>
+  <text x="80" y="80" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">The performance fields worth tagging now</text>
+  <text x="80" y="120" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="22">Make slow traces queryable for capacity and prompt tuning.</text>
+  <g filter="url(#shadow)">
+    <rect x="60" y="190" width="350" height="510" rx="24" fill="#ffffff" stroke="#0b75d1" stroke-width="2"/>
+    <rect x="60" y="190" width="10" height="510" rx="5" fill="#0b75d1"/>
+    <text x="92" y="235" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">WORKFLOW</text>
+    <text x="92" y="272" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">correctness score</text><text x="92" y="300" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">journey + prompt version</text><text x="92" y="328" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">total turns / retries</text><text x="92" y="356" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">LLM latency share</text><text x="92" y="384" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">MCP latency share</text><text x="92" y="412" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">queue + approval time</text><text x="92" y="440" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">cost per correct outcome</text><text x="92" y="468" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">request / workflow IDs</text>
+  </g><g filter="url(#shadow)">
+    <rect x="450" y="190" width="350" height="510" rx="24" fill="#ffffff" stroke="#6746d7" stroke-width="2"/>
+    <rect x="450" y="190" width="10" height="510" rx="5" fill="#6746d7"/>
+    <text x="482" y="235" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">GENERATION</text>
+    <text x="482" y="272" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">p50 / p90 / p95 / p99</text><text x="482" y="300" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">input + output tokens</text><text x="482" y="328" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">messageCount</text><text x="482" y="356" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">modelTurn</text><text x="482" y="384" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">maxOutputTokensReserved</text><text x="482" y="412" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">stopReason</text><text x="482" y="440" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">input:output ratio</text><text x="482" y="468" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">end-to-end output tok/s</text>
+  </g><g filter="url(#shadow)">
+    <rect x="840" y="190" width="350" height="510" rx="24" fill="#ffffff" stroke="#07835d" stroke-width="2"/>
+    <rect x="840" y="190" width="10" height="510" rx="5" fill="#07835d"/>
+    <text x="872" y="235" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">MCP + TOOL</text>
+    <text x="872" y="272" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">public tool + component</text><text x="872" y="300" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">tool path / fan-out</text><text x="872" y="328" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">max child vs sum</text><text x="872" y="356" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">p95 / p99 per tool</text><text x="872" y="384" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">downstream error class</text><text x="872" y="412" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">payload bytes</text><text x="872" y="440" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">idempotency result</text><text x="872" y="468" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">network vs execution</text>
+  </g><g filter="url(#shadow)">
+    <rect x="1230" y="190" width="310" height="510" rx="24" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+    <rect x="1230" y="190" width="10" height="510" rx="5" fill="#d97706"/>
+    <text x="1262" y="235" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">CAPACITY</text>
+    <text x="1262" y="272" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">workflows / second</text><text x="1262" y="300" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">turns / workflow</text><text x="1262" y="328" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">input + output TPM</text><text x="1262" y="356" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">429 / retry rate</text><text x="1262" y="384" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">retry amplification</text><text x="1262" y="412" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">active workflow count</text><text x="1262" y="440" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">admission queue time</text><text x="1262" y="468" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">telemetry gap</text>
+  </g><text x="800" y="780" text-anchor="middle" fill="#d64545" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">For streaming models, add TTFT + decode OTPS; Mantle does not publish those CloudWatch metrics today.</text>
+  <text x="80" y="860" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="16">BEDROCK × MCP PERFORMANCE LAB · SYNTHETIC VENDOR PAYMENTS</text>
+  </svg>

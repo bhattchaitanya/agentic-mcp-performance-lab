@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#406080" flood-opacity=".14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b75d1"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1450" cy="70" r="190" fill="#0b75d1" opacity=".08"/>
+  <text x="80" y="80" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">One agent workflow, three observability planes</text>
+  <text x="80" y="120" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="22">Gatling drives the system; W3C trace context connects LLM, agent, and MCP evidence.</text>
+  <g filter="url(#shadow)">
+    <rect x="70" y="260" width="270" height="230" rx="24" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+    <rect x="70" y="260" width="10" height="230" rx="5" fill="#d97706"/>
+    <text x="102" y="305" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">Gatling</text>
+    <text x="102" y="342" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">10 concurrent VUs</text><text x="102" y="370" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">randomized journeys</text><text x="102" y="398" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">local closed model</text>
+  </g><g filter="url(#shadow)">
+    <rect x="430" y="220" width="310" height="310" rx="24" fill="#ffffff" stroke="#0b75d1" stroke-width="2"/>
+    <rect x="430" y="220" width="10" height="310" rx="5" fill="#0b75d1"/>
+    <text x="462" y="265" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">LangGraph agent</text>
+    <text x="462" y="302" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Kimi chat adapter</text><text x="462" y="330" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">prompt A/B</text><text x="462" y="358" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">cost ledger</text><text x="462" y="386" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">business evaluator</text>
+  </g><g filter="url(#shadow)">
+    <rect x="830" y="220" width="300" height="310" rx="24" fill="#ffffff" stroke="#07835d" stroke-width="2"/>
+    <rect x="830" y="220" width="10" height="310" rx="5" fill="#07835d"/>
+    <text x="862" y="265" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">MCP server</text>
+    <text x="862" y="302" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">5 public tools</text><text x="862" y="330" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">nested components</text><text x="862" y="358" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">synthetic state</text><text x="862" y="386" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">idempotent schedule</text>
+  </g><g filter="url(#shadow)">
+    <rect x="1230" y="260" width="280" height="230" rx="24" fill="#ffffff" stroke="#6746d7" stroke-width="2"/>
+    <rect x="1230" y="260" width="10" height="230" rx="5" fill="#6746d7"/>
+    <text x="1262" y="305" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">Amazon Bedrock</text>
+    <text x="1262" y="342" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Kimi K2.5</text><text x="1262" y="370" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Mantle endpoint</text><text x="1262" y="398" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">pay per token</text>
+  </g><path d="M340 375 L430 375" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="385" y="363" text-anchor="middle" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">HTTP</text><path d="M740 320 L830 320" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="785" y="308" text-anchor="middle" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">MCP</text><path d="M740 450 L1230 450" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="985" y="438" text-anchor="middle" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">Chat Completions</text><g filter="url(#shadow)">
+    <rect x="360" y="620" width="350" height="150" rx="24" fill="#ffffff" stroke="#d64545" stroke-width="2"/>
+    <rect x="360" y="620" width="10" height="150" rx="5" fill="#d64545"/>
+    <text x="392" y="665" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">Jaeger</text>
+    <text x="392" y="702" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">distributed span timing</text><text x="392" y="730" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">service boundary + waterfall</text>
+  </g><g filter="url(#shadow)">
+    <rect x="890" y="620" width="350" height="150" rx="24" fill="#ffffff" stroke="#6746d7" stroke-width="2"/>
+    <rect x="890" y="620" width="10" height="150" rx="5" fill="#6746d7"/>
+    <text x="922" y="665" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">Langfuse</text>
+    <text x="922" y="702" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">quantiles + generations</text><text x="922" y="730" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">tokens, cost, scores</text>
+  </g><path d="M600 530 L535 620" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="567.5" y="563" text-anchor="middle" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">OTLP</text><path d="M980 530 L1065 620" fill="none" stroke="#0b75d1" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="1022.5" y="563" text-anchor="middle" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">OTel</text>
+  <text x="80" y="860" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="16">BEDROCK × MCP PERFORMANCE LAB · SYNTHETIC VENDOR PAYMENTS</text>
+  </svg>

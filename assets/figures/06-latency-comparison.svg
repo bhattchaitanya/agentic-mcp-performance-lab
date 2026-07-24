@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#406080" flood-opacity=".14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b75d1"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1450" cy="70" r="190" fill="#0b75d1" opacity=".08"/>
+  <text x="80" y="80" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">Prompt tuning cut the LLM long tail</text>
+  <text x="80" y="120" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="22">Langfuse generation p95 · Kimi K2.5 · same tools and 100% business correctness.</text>
+  <text x="180" y="285" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="20">Baseline prompt</text>
+    <rect x="180" y="300" width="520" height="54" rx="12" fill="#ffffff"/>
+    <rect x="180" y="300" width="520" height="54" rx="12" fill="#d64545"/>
+    <text x="715" y="336" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">14,882 ms</text><text x="180" y="455" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="20">Optimized prompt</text>
+    <rect x="180" y="470" width="520" height="54" rx="12" fill="#ffffff"/>
+    <rect x="180" y="470" width="265.8562021233705" height="54" rx="12" fill="#07835d"/>
+    <text x="715" y="506" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">7,608.6 ms</text><text x="180" y="680" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">48.9% lower generation p95</text>
+         <text x="180" y="730" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="22">14.88 s → 7.61 s · measured from Langfuse observations</text>
+  <text x="80" y="860" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="16">BEDROCK × MCP PERFORMANCE LAB · SYNTHETIC VENDOR PAYMENTS</text>
+  </svg>

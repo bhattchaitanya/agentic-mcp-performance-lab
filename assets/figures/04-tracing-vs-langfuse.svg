@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf4fb"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#406080" flood-opacity=".14"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b75d1"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1450" cy="70" r="190" fill="#0b75d1" opacity=".08"/>
+  <text x="80" y="80" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="700">Distributed tracing and Langfuse answer different questions</text>
+  <text x="80" y="120" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="22">Both share OpenTelemetry context, but their data models optimize for different decisions.</text>
+  <g filter="url(#shadow)">
+    <rect x="90" y="210" width="620" height="500" rx="24" fill="#ffffff" stroke="#d64545" stroke-width="2"/>
+    <rect x="90" y="210" width="10" height="500" rx="5" fill="#d64545"/>
+    <text x="122" y="255" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">Jaeger · system causality</text>
+    <text x="122" y="292" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Where did time go?</text><text x="122" y="320" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Agent → HTTP → MCP → nested component</text><text x="122" y="348" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">p50 / p95 service spans</text><text x="122" y="376" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">network and parallel fan-out</text><text x="122" y="404" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">incident triage and dependency timing</text>
+  </g><g filter="url(#shadow)">
+    <rect x="890" y="210" width="620" height="500" rx="24" fill="#ffffff" stroke="#6746d7" stroke-width="2"/>
+    <rect x="890" y="210" width="10" height="500" rx="5" fill="#6746d7"/>
+    <text x="922" y="255" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">Langfuse · LLM causality</text>
+    <text x="922" y="292" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">Why did the model behave this way?</text><text x="922" y="320" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">prompt and tool schema versions</text><text x="922" y="348" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">generation input/output</text><text x="922" y="376" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">tokens, estimated cost, model latency</text><text x="922" y="404" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="18">quality score and tool selection</text>
+  </g><circle cx="800" cy="450" r="96" fill="#ffffff" stroke="#0b75d1" stroke-width="3"/>
+       <text x="800" y="435" text-anchor="middle" fill="#172338" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="700">shared</text>
+       <text x="800" y="470" text-anchor="middle" fill="#0b75d1" font-family="Inter,Arial,sans-serif" font-size="20">trace context</text>
+       <text x="800" y="505" text-anchor="middle" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="16">W3C traceparent</text>
+  <text x="80" y="860" fill="#52677d" font-family="Inter,Arial,sans-serif" font-size="16">BEDROCK × MCP PERFORMANCE LAB · SYNTHETIC VENDOR PAYMENTS</text>
+  </svg>
